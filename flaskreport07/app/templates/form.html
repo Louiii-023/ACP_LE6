@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="center-container">
+    <h1>{{ action }} Record</h1>
+
+    <form method="POST" action="">
+        {{ form.hidden_tag() }}
+
+        <div>
+            {{ form.title.label }}<br>
+            {{ form.title(size=40, style="padding:10px; margin:5px;") }}
+        </div>
+        <div>
+            {{ form.content.label }}<br>
+            {{ form.content(rows=5, cols=40, style="padding:10px; margin:5px;") }}
+        </div>
+        <div>
+            {{ form.submit(class_="btn") }}
+        </div>
+    </form>
+
+    <div class="button-group" style="margin-top:20px;">
+        <a href="{{ url_for('main.index') }}" class="btn">Home</a>
+    </div>
+
+    </div>
+</div>
+{% endblock %}

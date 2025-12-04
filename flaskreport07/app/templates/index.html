@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="center-container">
+    <h1>Flask Reports Dashboard</h1>
+    <p>Welcome to Flask Reports Management – your personal record keeper!</p>
+
+    <div class="button-group">
+        <a href="{{ url_for('main.list_records') }}" class="btn">View Records</a>
+        <a href="{{ url_for('main.create_record') }}" class="btn">Add Record</a>
+        <a href="{{ url_for('main.about') }}" class="btn">About</a>
+    </div>
+</div>
+{% endblock %}
